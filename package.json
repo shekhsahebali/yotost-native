@@ -1,0 +1,34 @@
+{
+  "name": "yotost-native",
+  "version": "1.0.0",
+  "description": "AI-themed animated toast notification library for React Native — 27 toast types, 10 themes, light/dark mode, extended types (loading, countdown, multi-step, safety-scan, streaming, with-action & more)",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "react-native",
+    "toast",
+    "notification",
+    "ai-themed",
+    "animated",
+    "themes",
+    "cyberpunk",
+    "matrix",
+    "loading",
+    "countdown",
+    "multi-step",
+    "streaming",
+    "safety-scan",
+    "typescript",
+    "light-mode",
+    "dark-mode"
+  ],
+  "peerDependencies": {
+    "react": ">=17",
+    "react-native": ">=0.64"
+  },
+  "author": "",
+  "license": "ISC"
+}
